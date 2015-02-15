@@ -7,6 +7,21 @@
 
 # Slots
 
+## 一覧
+
+| slot                   | type                | :accessor                  |
+|------------------------|---------------------|----------------------------|
+| directory              | pathname            | get-directory              |
+| root-objects           | hash-table          | get-root-objects           |
+| options                | hash-table          | ---                        |
+| snapshot               | pathname            | get-snapshot               |
+| transaction-log        | pathname            | get-transaction-log        |
+| transaction-log-stream | stream              | get-transaction-log-stream |
+| serializer             | function            | get-serializer             |
+| deserializer           | function            | get-deserializer           |
+| file-extension         | string              | get-file-extension         |
+| serialization-state    | serialization-state | ---                        |
+| transaction-hook       | function            | get-transaction-hook       |
 ## directory
 
 | parm      | value         |
