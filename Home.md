@@ -5,9 +5,10 @@ Contents
 3. 他のどうでもエエこと
 ```
 
-# なんで upanishad 使ったほうがエエん？
-だいたいこんな感じ。
+# どこから来た？
+[cl-prevalence](https://common-lisp.net/project/cl-prevalence/) からフォークしたプロジェクトです。
 
+# どこへ行く？
 1. Windos とかでRDBに繋ぐん、なんか上手いことイカじゃん。
 2. CLOSオブジェクトをそのまま保管したいじゃん。
 3. 簡単なんがエエじゃん。
