@@ -1,14 +1,12 @@
 Upanishad Wiki のホームページです。
 
-``` text
-Contents
-1. どこから来た？
-2. どこへ行く？
-3. どんな機能がある？
-4. どんな仕組み？
-5. 命名規則の素
-6. 利用実績
-```
+>Contents  
+1. どこから来た？  
+2. どこへ行く？  
+3. どんな機能がある？  
+4. どんな仕組み？  
+5. 命名規則の素  
+6. 利用実績  
 
 # どこから来た？
 [cl-prevalence](https://common-lisp.net/project/cl-prevalence/) からフォークしたプロジェクトです。
