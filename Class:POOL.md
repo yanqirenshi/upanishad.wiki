@@ -10,12 +10,12 @@
 | slot                                              | description                                                                                            |
 |---------------------------------------------------|--------------------------------------------------------------------------------------------------------|
 | [memes](#memes)                                   | オブジェクトをここで管理します。                                                                       |
-| [indexes](#indexes)                               | インデックスをここで管理します。しかしプライマリーキーである %id のインデックスは memes で管理します。 |
-| [root-objects](#root-objects)                     | [廃棄予定] オブジェクトをここにためておきます。廃棄後は memes がその代りとなります。                   |
-| [index-objects](#index-objects)                   | [廃棄予定] インデックスをここで管理します。廃棄後は indexes がその代りとなります。                     |
+| [indexes](#indexes)                               | インデックスをここで管理します。<br>しかしプライマリーキーである %id のインデックスは memes で管理します。 |
+| [root-objects](#root-objects)                     | [廃棄予定] オブジェクトをここにためておきます。<br>廃棄後は memes がその代りとなります。                   |
+| [index-objects](#index-objects)                   | [廃棄予定] インデックスをここで管理します。<br>廃棄後は indexes がその代りとなります。                     |
 | [options](#options)                               |                                                                                                        |
 | [directory](#directory)                           | 永続化したデータを保管するディレクトリです。                                                           |
-| [snapshot](#snapshot)                             | 永続化する先(ファイル名)です。保管単位毎にファイル名が存在します。連想配列で保管しています。           |
+| [snapshot](#snapshot)                             | 永続化する先(ファイル名)です。<br>保管単位毎にファイル名が存在します。<br>連想配列で保管しています。           |
 | [transaction-log](#transaction-log)               |                                                                                                        |
 | [transaction-log-stream](#transaction-log-stream) |                                                                                                        |
 | [serializer](#serializer)                         | オブジェクトを永続化するための関数が入っています。                                                     |
@@ -137,3 +137,5 @@
 | :reader   | ---                  |
 | :initarg  | :transaction-hook    |
 | :accessor | get-transaction-hook |
+
+## Operator
