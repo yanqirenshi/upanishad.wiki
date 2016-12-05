@@ -1,28 +1,43 @@
+リレーショナルDBとかで言うところのDBインスタンスのクラスです。
 
+このクラスにオブジェクトを入れて管理します。
 
-# Description
-
-# Class Precedence List
+## Class Precedence List
 [t](http://www.lispworks.com/documentation/lw61/CLHS/Body/t_t.htm)
 
-# Slots
+## Slots
 
-## 一覧
+| slot                                              | description                                                                                            |
+|---------------------------------------------------|--------------------------------------------------------------------------------------------------------|
+| [memes](#memes)                                   | オブジェクトをここで管理します。                                                                       |
+| [indexes](#indexes)                               | インデックスをここで管理します。しかしプライマリーキーである %id のインデックスは memes で管理します。 |
+| [root-objects](#root-objects)                     | [廃棄予定] オブジェクトをここにためておきます。廃棄後は memes がその代りとなります。                   |
+| [index-objects](#index-objects)                   | [廃棄予定] インデックスをここで管理します。廃棄後は indexes がその代りとなります。                     |
+| [options](#options)                               |                                                                                                        |
+| [directory](#directory)                           | 永続化したデータを保管するディレクトリです。                                                           |
+| [snapshot](#snapshot)                             | 永続化する先(ファイル名)です。保管単位毎にファイル名が存在します。連想配列で保管しています。           |
+| [transaction-log](#transaction-log)               |                                                                                                        |
+| [transaction-log-stream](#transaction-log-stream) |                                                                                                        |
+| [serializer](#serializer)                         | オブジェクトを永続化するための関数が入っています。                                                     |
+| [deserializer](#deserializer)                     | 永続化したデータをオブジェクトに戻すための関数が入っています。                                         |
+| [file-extension](#file-extension)                 |                                                                                                        |
+| [serialization-state](#serialization-state)       |                                                                                                        |
+| [transaction-hook](#transaction-hook)             |                                                                                                        |
 
-| slot                   | type                | :accessor                  |
-|------------------------|---------------------|----------------------------|
-| directory              | pathname            | get-directory              |
-| root-objects           | hash-table          | get-root-objects           |
-| options                | hash-table          | ---                        |
-| snapshot               | pathname            | get-snapshot               |
-| transaction-log        | pathname            | get-transaction-log        |
-| transaction-log-stream | stream              | get-transaction-log-stream |
-| serializer             | function            | get-serializer             |
-| deserializer           | function            | get-deserializer           |
-| file-extension         | string              | get-file-extension         |
-| serialization-state    | serialization-state | ---                        |
-| transaction-hook       | function            | get-transaction-hook       |
-## directory
+### memes
+### indexes
+### root-objects
+
+| parm      | value                       |
+|-----------|-----------------------------|
+| type      | hash-table                  |
+| :initform | (make-hash-table :test 'eq) |
+| :reader   | ---                         |
+| :initarg  | ---                         |
+| :accessor | get-root-objects            |
+
+### index-objects
+### directory
 
 | parm      | value         |
 |-----------|---------------|
@@ -33,17 +48,7 @@
 | :accessor | get-directory |
 
 
-## root-objects
-
-| parm      | value                       |
-|-----------|-----------------------------|
-| type      | hash-table                  |
-| :initform | (make-hash-table :test 'eq) |
-| :reader   | ---                         |
-| :initarg  | ---                         |
-| :accessor | get-root-objects            |
-
-## options
+### options
 
 | parm      | value                       |
 |-----------|-----------------------------|
@@ -53,7 +58,7 @@
 | :initarg  | ---                         |
 | :accessor | ---                         |
 
-## snapshot
+### snapshot
 
 | parm      | value        |
 |-----------|--------------|
@@ -63,7 +68,7 @@
 | :initarg  | ---          |
 | :accessor | get-snapshot |
 
-## transaction-log
+### transaction-log
 
 | parm      | value               |
 |-----------|---------------------|
@@ -73,7 +78,7 @@
 | :initarg  | ---                 |
 | :accessor | get-transaction-log |
 
-## transaction-log-stream
+### transaction-log-stream
 
 | parm      | value                      |
 |-----------|----------------------------|
@@ -83,7 +88,7 @@
 | :initarg  | ---                        |
 | :accessor | get-transaction-log-stream |
 
-## serializer
+### serializer
 
 | parm      | value           |
 |-----------|-----------------|
@@ -93,7 +98,7 @@
 | :initarg  | :serializer     |
 | :accessor | get-serializer  |
 
-## deserializer
+### deserializer
 
 | parm      | value             |
 |-----------|-------------------|
@@ -103,7 +108,7 @@
 | :initarg  | :deserializer     |
 | :accessor | get-deserializer  |
 
-## file-extension
+### file-extension
 
 | parm      | value              |
 |-----------|--------------------|
@@ -113,7 +118,7 @@
 | :initarg  | :file-extension    |
 | :accessor | get-file-extension |
 
-## serialization-state
+### serialization-state
 
 | parm      | value                      |
 |-----------|----------------------------|
@@ -123,7 +128,7 @@
 | :initarg  | ---                        |
 | :accessor | ---                        |
 
-## transaction-hook
+### transaction-hook
 
 | parm      | value                |
 |-----------|----------------------|
