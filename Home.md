@@ -53,3 +53,5 @@ MongoDB をひとつの目標にしています。
 # 利用実績
 [Graph database](https://en.wikipedia.org/wiki/Graph_database)の [森羅万象](https://github.com/yanqirenshi/shinrabanshou) では永続化層にこの Upanishad を利用しています。
 
+# Wiki を描く素材
+- [[Template]]
