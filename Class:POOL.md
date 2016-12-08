@@ -139,3 +139,12 @@
 | :accessor | get-transaction-hook |
 
 ## Operator
+
+### Managed Pool のメソッド
+
+| target  | find      | get       | add                  | remove                    | update               |
+|---------|-----------|-----------|----------------------|---------------------------|----------------------|
+| indexes | ---       | get-index | tx-add-index         | tx-remove-index           | ---                  |
+| index   | ---       | ---       | tx-add-meme-to-index | tx-remove-meme-from-index | ---                  |
+| memes   | ---       | get-memes | tx-add-memes         | tx-remove-memes           | ---                  |
+| meme    | find-meme | get-meme  | tx-create-meme       | tx-delete-meme            | tx-change-meme-slots |
