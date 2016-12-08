@@ -1,5 +1,3 @@
-Class: MEMES
-
 # Class Precedence List
 [t](http://www.lispworks.com/documentation/lw61/CLHS/Body/t_t.htm)
 
@@ -14,7 +12,7 @@ Class: MEMES
 ## Operators
 
 | name            | args                      | values | type             |
-|-----------------+---------------------------+--------+------------------|
+|-----------------|---------------------------|--------|------------------|
 | __get-meme__    | memes %id                 | ???    | function         |
 | __add-meme__    | memes meme                | ???    | generic function |
 | __make-memes__  | meme-class &key meme-list | ???    | generic function |
