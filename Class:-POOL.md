@@ -26,6 +26,30 @@
 
 
 ## Operator
+### Execute
+
+| operator                              | description |
+|---------------------------------------|-------------|
+| [[Generic Function: LOG TRANSACTION]] |             |
+| [[Generic Function: EXECUTE ON]]      |             |
+| [[Generic Function: EXECUTE]]         |             |
+
+### Closing
+
+| operator                                 | description |
+|------------------------------------------|-------------|
+| [[Generic Function: CLOSE OPEN STREAMS]] |             |
+| [[Generic Function: STOP]]               |             |
+| [[Generic Function: DELETE ALL FILES]]   |             |
+| [[Generic Function: CLEAR-OBJECTS]]      |             |
+| [[Generic Function: TOTALLY-DESTROY]]    |             |
+
+### Make
+
+| operator                       | description |
+|--------------------------------|-------------|
+| [[Function: MAKE-POOL]]        |             |
+| [[Function: MAKE-TRANSACTION]] |             |
 
 ### Managed Pool のメソッド
 
