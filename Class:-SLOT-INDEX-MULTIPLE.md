@@ -1,14 +1,14 @@
+package: upanishad.index
+
 # Class Precedence List
 
-???
+[[Class: SLOT-INDEX]]
 
 ## Slots
 
-| slot    | accessor | initarg | initform |
-|---------|----------|---------|----------|
-| __???__ | ???      | ???     | ???      |
-| __???__ | ???      | ???     | ???      |
-| __???__ | ???      | ???     | ???      |
+| slot               | accessor       | initarg         | initform                        |
+|--------------------|----------------|-----------------|---------------------------------|
+| __value->objects__ | value->objects | :value->objects | (make-hash-table :test 'equalp) |
 
 ## Operators
 
