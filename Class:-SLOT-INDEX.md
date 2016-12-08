@@ -12,6 +12,15 @@ package: upanishad.index
 | __slot-symbol__   | slot-symbol   | :slot-symbol   | nil               |
 | __object->value__ | object->value | :object->value | (make-hash-table) |
 
+### class-symbol
+対象のクラス
+
+### slot-symbol
+対象のクラスのインデックス
+
+### object->value
+これ何やったっけ？
+残骸？
 
 ## Operators
 
