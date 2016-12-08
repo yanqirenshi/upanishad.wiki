@@ -26,22 +26,22 @@
 
 __定義内容__
 
-| slot                   | type                | :initform                  | :reader                 | :initarg          | :accessor                  |
-|------------------------|---------------------|----------------------------|-------------------------|-------------------|----------------------------|
-| memes                  | hash-table          | hash-table('eq)            | ---                     | ---               | memes                      |
-| indexes                | hash-table          | hash-table('eq)            | ---                     | ---               | indexes                    |
-| root-objects           | hash-table          | hash-table('eq)            | ---                     | ---               | root-objects               |
-| index-objects          | hash-table          | hash-table('eq)            | ---                     | ---               | index-objects              |
-| directory              | pathname            | ---                        | ---                     | :directory        | get-directory              |
-| options                | hash-table          | hash-table('eq)            | ---                     | ---               | ---                        |
-| snapshot               | pathname            | ---                        | ---                     | ---               | get-snapshot               |
-| transaction-log        | pathname            | ---                        | ---                     | ---               | get-transaction-log        |
-| transaction-log-stream | stream              | nil                        | ---                     | ---               | get-transaction-log-stream |
-| serializer             | function            | #'serialize-xml            | ---                     | :serializer       | get-serializer             |
-| deserializer           | function            | #'deserialize-xml          | ---                     | :deserializer     | get-deserializer           |
-| file-extension         | string              | "xml"                      | ---                     | :file-extension   | get-file-extension         |
-| serialization-state    | serialization-state | (make-serialization-state) | get-serialization-state | ---               | ---                        |
-| transaction-hook       | function            | #'identity                 | ---                     | :transaction-hook | get-transaction-hook       |
+| slot                   | type                | :initform                  | :initarg          | :accessor/:reader              |
+|------------------------|---------------------|----------------------------|-------------------|--------------------------------|
+| memes                  | hash-table          | hash-table('eq)            | ---               | memes                          |
+| indexes                | hash-table          | hash-table('eq)            | ---               | indexes                        |
+| root-objects           | hash-table          | hash-table('eq)            | ---               | root-objects                   |
+| index-objects          | hash-table          | hash-table('eq)            | ---               | index-objects                  |
+| directory              | pathname            | ---                        | :directory        | get-directory                  |
+| options                | hash-table          | hash-table('eq)            | ---               | ---                            |
+| snapshot               | pathname            | ---                        | ---               | get-snapshot                   |
+| transaction-log        | pathname            | ---                        | ---               | get-transaction-log            |
+| transaction-log-stream | stream              | nil                        | ---               | get-transaction-log-stream     |
+| serializer             | function            | #'serialize-xml            | :serializer       | get-serializer                 |
+| deserializer           | function            | #'deserialize-xml          | :deserializer     | get-deserializer               |
+| file-extension         | string              | "xml"                      | :file-extension   | get-file-extension             |
+| serialization-state    | serialization-state | (make-serialization-state) | ---               | ---<br>get-serialization-state |
+| transaction-hook       | function            | #'identity                 | :transaction-hook | get-transaction-hook           |
 
 ## Operator
 
