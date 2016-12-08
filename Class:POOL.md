@@ -24,119 +24,24 @@
 | [serialization-state](#serialization-state)       |                                                                                                        |
 | [transaction-hook](#transaction-hook)             |                                                                                                        |
 
-### memes
-### indexes
-### root-objects
+__定義内容__
 
-| parm      | value                       |
-|-----------|-----------------------------|
-| type      | hash-table                  |
-| :initform | (make-hash-table :test 'eq) |
-| :reader   | ---                         |
-| :initarg  | ---                         |
-| :accessor | get-root-objects            |
-
-### index-objects
-### directory
-
-| parm      | value         |
-|-----------|---------------|
-| type      | pathname      |
-| :initform | ---           |
-| :reader   | ---           |
-| :initarg  | :directory    |
-| :accessor | get-directory |
-
-
-### options
-
-| parm      | value                       |
-|-----------|-----------------------------|
-| type      | hash-table                  |
-| :initform | (make-hash-table :test 'eq) |
-| :reader   | ---                         |
-| :initarg  | ---                         |
-| :accessor | ---                         |
-
-### snapshot
-
-| parm      | value        |
-|-----------|--------------|
-| type      | pathname     |
-| :initform | ---          |
-| :reader   | ---          |
-| :initarg  | ---          |
-| :accessor | get-snapshot |
-
-### transaction-log
-
-| parm      | value               |
-|-----------|---------------------|
-| type      | pathname            |
-| :initform | ---                 |
-| :reader   | ---                 |
-| :initarg  | ---                 |
-| :accessor | get-transaction-log |
-
-### transaction-log-stream
-
-| parm      | value                      |
-|-----------|----------------------------|
-| type      | stream                     |
-| :initform | nil                        |
-| :reader   | ---                        |
-| :initarg  | ---                        |
-| :accessor | get-transaction-log-stream |
-
-### serializer
-
-| parm      | value           |
-|-----------|-----------------|
-| type      | function        |
-| :initform | #'serialize-xml |
-| :reader   | ---             |
-| :initarg  | :serializer     |
-| :accessor | get-serializer  |
-
-### deserializer
-
-| parm      | value             |
-|-----------|-------------------|
-| type      | function          |
-| :initform | #'deserialize-xml |
-| :reader   | ---               |
-| :initarg  | :deserializer     |
-| :accessor | get-deserializer  |
-
-### file-extension
-
-| parm      | value              |
-|-----------|--------------------|
-| type      | string             |
-| :initform | "xml"              |
-| :reader   | ---                |
-| :initarg  | :file-extension    |
-| :accessor | get-file-extension |
-
-### serialization-state
-
-| parm      | value                      |
-|-----------|----------------------------|
-| type      | serialization-state        |
-| :initform | (make-serialization-state) |
-| :reader   | get-serialization-state    |
-| :initarg  | ---                        |
-| :accessor | ---                        |
-
-### transaction-hook
-
-| parm      | value                |
-|-----------|----------------------|
-| type      | function             |
-| :initform | #'identity           |
-| :reader   | ---                  |
-| :initarg  | :transaction-hook    |
-| :accessor | get-transaction-hook |
+| slot                   | type                | :initform                  | :reader                 | :initarg          | :accessor                  |
+|------------------------|---------------------|----------------------------|-------------------------|-------------------|----------------------------|
+| memes                  | hash-table          | hash-table('eq)            | ---                     | ---               | memes                      |
+| indexes                | hash-table          | hash-table('eq)            | ---                     | ---               | indexes                    |
+| root-objects           | hash-table          | hash-table('eq)            | ---                     | ---               | root-objects               |
+| index-objects          | hash-table          | hash-table('eq)            | ---                     | ---               | index-objects              |
+| directory              | pathname            | ---                        | ---                     | :directory        | get-directory              |
+| options                | hash-table          | hash-table('eq)            | ---                     | ---               | ---                        |
+| snapshot               | pathname            | ---                        | ---                     | ---               | get-snapshot               |
+| transaction-log        | pathname            | ---                        | ---                     | ---               | get-transaction-log        |
+| transaction-log-stream | stream              | nil                        | ---                     | ---               | get-transaction-log-stream |
+| serializer             | function            | #'serialize-xml            | ---                     | :serializer       | get-serializer             |
+| deserializer           | function            | #'deserialize-xml          | ---                     | :deserializer     | get-deserializer           |
+| file-extension         | string              | "xml"                      | ---                     | :file-extension   | get-file-extension         |
+| serialization-state    | serialization-state | (make-serialization-state) | get-serialization-state | ---               | ---                        |
+| transaction-hook       | function            | #'identity                 | ---                     | :transaction-hook | get-transaction-hook       |
 
 ## Operator
 
