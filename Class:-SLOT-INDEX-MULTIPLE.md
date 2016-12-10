@@ -10,7 +10,7 @@
 |--------------------|------------|----------------|--------|-----------------|
 | __value->objects__ | hash table | value->objects | ---    | :value->objects |
 
-### value-ht (value->objects)
+### value->objects
 
 こんな感じの構成。
 
