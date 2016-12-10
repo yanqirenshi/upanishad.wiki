@@ -34,11 +34,29 @@ package: upanishad.index
 
 ## Operators
 
-| name    | args | values | type |
-|---------|------|--------|------|
-| __???__ | ???  | ???    | ???  |
-| __???__ | ???  | ???    | ???  |
-| __???__ | ???  | ???    | ???  |
+| type             | operator          | description                                                  |
+|------------------|-------------------|--------------------------------------------------------------|
+| Generic Function | __add-object__    | インデックスにオブジェクトを追加する。                       |
+| Generic Function | __remove-object__ | インデックスからオブジェクトを削除する。                     |
+| Function         | __change-object__ | オブジェクトの値を変更した時に、インデックスの値を変更する。 |
+
+### add-object
+
+__args__
+
+__values__
+
+### remove-object
+
+__args__
+
+__values__
+
+### change-object
+
+__args__
+
+__values__
 
 ## Description
 
