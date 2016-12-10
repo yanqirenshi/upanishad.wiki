@@ -6,44 +6,42 @@
 
 ## Slots
 
-| slot                              | description |
-|-----------------------------------|-------------|
-| __[class-symbol](#class-symbol)__ |             |
-| __[slot-symbol](#slot-symbol)__   |             |
-| __[%id->value](#%id->value)__     |             |
-
+| slot                              | type | accessor     | reader | initarg       |
+|-----------------------------------|------|--------------|--------|---------------|
+| __[class-symbol](#class-symbol)__ |      | class-symbol | ---    | :class-symbol |
+| __[slot-symbol](#slot-symbol)__   |      | slot-symbol  | ---    | :slot-symbol  |
+| __[%id->value](#%id->value)__     |      | %id->value   | ---    | :%id->value   |
 
 ### class-symbol
-対象のクラス
 
-| accessor     | reader | initarg       |
-|--------------|--------|---------------|
-| class-symbol | ---    | :class-symbol |
-
-__initform__
+#### 初期値
 
 nil
 
 ### slot-symbol
 対象のクラスのインデックス
 
-| accessor    | reader | initarg      |
-|-------------|--------|--------------|
-| slot-symbol | ---    | :slot-symbol |
-
-__initform__
+#### 初期値
 
 nil
 
 ### %id->value
 
-| accessor   | reader | initarg     |
-|------------|--------|-------------|
-| %id->value | ---    | :%id->value |
+%id と value の関係を保持している連想配列。
 
-__initform__
+meme から登録されている値を取得する。
 
-`(make-hash-table :test 'equalp)`
+このスロットにより meme が index に登録されているか確認が可能。
+
+連想配列のキーと値は以下の通り。
+
+|       | type     | description                              |
+|-------+----------+------------------------------------------|
+| key   | integer  | meme の %id                              |
+| value | いろいろ | インデックスに登録されているスロットの値 |
+
+#### 初期値
+`(make-hash-table :test '=)`
 
 ## Operators
 
