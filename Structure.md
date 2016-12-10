@@ -1,3 +1,2 @@
 - [[Classes]]
 - [[Packages]]
-- [[Package: UPANISHAD.INDEX]]
