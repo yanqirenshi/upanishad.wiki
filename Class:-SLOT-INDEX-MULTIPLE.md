@@ -10,6 +10,32 @@ package: upanishad.index
 |--------------------|----------------|-----------------|---------------------------------|
 | __value->objects__ | value->objects | :value->objects | (make-hash-table :test 'equalp) |
 
+### value-ht (value->objects)
+
+こんな感じの構成。
+
+```
++------------------------------hash-table--+
+| slot value | hash table                  | <--- value-ht (value->object)
+|============+=============================|
+| value 1    | +-------------hash-table--+ |
+|            | | %id | object            |<------ %id-ht (object->object)
+|            | |=====+===================| |
+|            | |   1 | Object Instance 1 | |
+|            | |   2 | Object Instance 2 | |
+|            | |   3 | Object Instance 3 | |
+|            | |   : |        :          | |
+|            | |   : |        :          | |
+|            | +-------------------------+ |
+|------------|-----------------------------|
+| value 2    | hash table 2                |
+| value 3    | hash table 3                |
+|   :        |      :                      |
+|   :        |      :                      |
++------------------------------------------+
+```
+
+
 ## Operators
 
 | name    | args | values | type |
