@@ -40,29 +40,27 @@
 
 ### add-object
 
-__args__
+|       | name  | type | description |
+|-------|-------|------|-------------|
+| args  | index |      |             |
+|       | meme  |      |             |
+| value | index |      |             |
 
-__values__
-
-index
-
-__description__
-
-1. "%id - meme" で既に存在する場合なにもしない。
-2. meme が既に別の value で登録されている場合はエラーとする。
-3. %id->value に登録する。
-4. value->objects に登録する。
 ### remove-object
 
-__args__
-
-__values__
+|       | name  | type | description |
+|-------|-------|------|-------------|
+| args  | index |      |             |
+|       | meme  |      |             |
+| value | index |      |             |
 
 ### change-object
 
-__args__
-
-__values__
+|       | name  | type | description |
+|-------|-------|------|-------------|
+| args  | index |      |             |
+|       | meme  |      |             |
+| value | index |      |             |
 
 ## Description
 
