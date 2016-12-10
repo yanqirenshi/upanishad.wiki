@@ -6,21 +6,41 @@
 
 ## Slots
 
-| slot              | accessor      | initarg        | initform          |
-|-------------------|---------------|----------------|-------------------|
-| __class-symbol__  | class-symbol  | :class-symbol  | nil               |
-| __slot-symbol__   | slot-symbol   | :slot-symbol   | nil               |
-| __object->value__ | object->value | :object->value | (make-hash-table) |
+| slot                              | description |
+|-----------------------------------|-------------|
+| __[class-symbol](#class-symbol)__ |             |
+| __[slot-symbol](#slot-symbol)__   |             |
+| __[%id->value](#%id->value)__     |             |
+
 
 ### class-symbol
 対象のクラス
 
+|          | description |
+|----------|-------------|
+| accessor |             |
+| reader   |             |
+| initarg  |             |
+| initform |             |
+
 ### slot-symbol
 対象のクラスのインデックス
 
-### object->value
-これ何やったっけ？
-残骸？
+|          | description |
+|----------|-------------|
+| accessor |             |
+| reader   |             |
+| initarg  |             |
+| initform |             |
+
+### %id->value
+
+|          | description |
+|----------|-------------|
+| accessor |             |
+| reader   |             |
+| initarg  |             |
+| initform |             |
 
 ## Operators
 
