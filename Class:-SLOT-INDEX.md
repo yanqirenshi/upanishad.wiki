@@ -16,31 +16,34 @@
 ### class-symbol
 対象のクラス
 
-|          | description |
-|----------|-------------|
-| accessor |             |
-| reader   |             |
-| initarg  |             |
-| initform |             |
+| accessor     | reader | initarg       |
+|--------------|--------|---------------|
+| class-symbol | ---    | :class-symbol |
+
+__initform__
+
+nil
 
 ### slot-symbol
 対象のクラスのインデックス
 
-|          | description |
-|----------|-------------|
-| accessor |             |
-| reader   |             |
-| initarg  |             |
-| initform |             |
+| accessor    | reader | initarg      |
+|-------------|--------|--------------|
+| slot-symbol | ---    | :slot-symbol |
+
+__initform__
+
+nil
 
 ### %id->value
 
-|          | description |
-|----------|-------------|
-| accessor |             |
-| reader   |             |
-| initarg  |             |
-| initform |             |
+| accessor   | reader | initarg     |
+|------------|--------|-------------|
+| %id->value | ---    | :%id->value |
+
+__initform__
+
+`(make-hash-table :test 'equalp)`
 
 ## Operators
 
