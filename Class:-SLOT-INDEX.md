@@ -38,3 +38,5 @@ package: upanishad.index
 
 - [[Classes]]
 - [[Class: INDEX]]
+- [[Class: SLOT INDEX UNIQUE]]
+- [[Class: SLOT INDEX MULTIPLE]]
