@@ -14,26 +14,49 @@ __Structure__
 
 ## Generic Function
 
-| type             | operator                                                                         | description                                                  |
-|------------------|----------------------------------------------------------------------------------|--------------------------------------------------------------|
-| Generic Function | <span style="word-break: break-word;">__[add-object](#add-object)__</span>       | インデックスにオブジェクトを追加する。                       |
-| Generic Function | <span style="word-break: break-word;">__[remove-object](#remove-object)__</span> | インデックスからオブジェクトを削除する。                     |
-| Generic Function | <span style="word-break: break-word;">__[change-object](#change-object)__</span> | オブジェクトの値を変更した時に、インデックスの値を変更する。 |
+| type             | operator                            | description                                                  |
+|------------------|-------------------------------------|--------------------------------------------------------------|
+| Generic Function | __[get-index-key](#get-index-key)__ | インデックスにオブジェクトを追加する。                       |
+| Generic Function | __[add-object](#add-object)__       | インデックスにオブジェクトを追加する。                       |
+| Generic Function | __[add-objects](#add-objects)__     | インデックスにオブジェクトを追加する。                       |
+| Generic Function | __[remove-object](#remove-object)__ | インデックスからオブジェクトを削除する。                     |
+| Generic Function | __[change-object](#change-object)__ | オブジェクトの値を変更した時に、インデックスの値を変更する。 |
 
-## add-object
+### get-index-key
 
-### args
+|        | name  | description |
+|--------|-------|-------------|
+| args   | index |             |
+| values | ???   |             |
 
-### value
+### add-object
 
-## remove-object
+|        | name   | description |
+|--------|--------|-------------|
+| args   | index  |             |
+|        | object |             |
+| values | index  |             |
 
-### args
+### add-objects
 
-### value
+|        | name   | description |
+|--------|--------|-------------|
+| args   | index  |             |
+|        | object |             |
+| values | index  |             |
 
-## change-object
+### remove-object
 
-### args
+|        | name   | description |
+|--------|--------|-------------|
+| args   | index  |             |
+|        | object |             |
+| values | index  |             |
 
-### value
+### change-object
+
+|        | name   | description |
+|--------|--------|-------------|
+| args   | index  |             |
+|        | object |             |
+| values | index  |             |
