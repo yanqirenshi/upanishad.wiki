@@ -15,8 +15,22 @@ package: upanishad.index
 - key: slot value
 - value: meme
 
+こんな感じ。
+
+```
++------------hash-table--+
+| slot value | object    |
+|============+===========|
+| value 1    | object 1  |
+| value 2    | object 2  |
+| value 3    | object 3  |
+|   :        |      :    |
+|   :        |      :    |
++------------------------+
+```
+
 ### value->object
-これ何やったっけ？
+これは利用していないな。
 
 ## Operators
 
