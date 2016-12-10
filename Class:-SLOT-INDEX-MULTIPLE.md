@@ -6,9 +6,9 @@
 
 ## Slots
 
-| slot               | accessor       | initarg         | initform                        |
-|--------------------|----------------|-----------------|---------------------------------|
-| __value->objects__ | value->objects | :value->objects | (make-hash-table :test 'equalp) |
+| slot               | type       | accessor       | reader | initarg         |
+|--------------------|------------|----------------|--------|-----------------|
+| __value->objects__ | hash table | value->objects | ---    | :value->objects |
 
 ### value-ht (value->objects)
 
@@ -19,12 +19,12 @@
 | value->objects (hash-table)                           |
 |=======================================================|
 | slot value | hash table                               |
-|------------+------------------------------------------|
+|------------|------------------------------------------|
 | value 1    | +---------------------------+            |
 |            | | %id->objects (hash-table) |            |
 |            | |===========================|            |
 |            | | %id | object              |            |
-|            | |-----+---------------------|            |
+|            | |-----|---------------------|            |
 |            | |   1 | Object Instance 1   |            |
 |            | |   2 | Object Instance 2   |            |
 |            | |   3 | Object Instance 3   |            |
@@ -37,6 +37,9 @@
 +-------------------------------------------------------+
 ```
 
+### 初期値
+
+`(make-hash-table :test 'equalp)`
 
 ## Operators
 
