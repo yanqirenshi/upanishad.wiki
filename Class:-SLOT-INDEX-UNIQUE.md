@@ -6,16 +6,12 @@
 
 ## Slots
 
-| slot              | accessor      | initarg        | initform                        |
-|-------------------|---------------|----------------|---------------------------------|
-| __contents__      | contents      | :contents      | (make-hash-table :test 'equalp) |
-| __value->object__ | value->object | :value->object | (make-hash-table :test 'equalp) |
+| slot              | type       | accessor      | reader | initarg        |
+|-------------------|------------|---------------|--------|----------------|
+| __value->object__ | hash table | value->object | ---    | :value->object |
 
-### contents
-- key: slot value
-- value: meme
-
-こんな感じ。
+### value->object
+値と meme の関係を管理している。
 
 ```
 +------------hash-table--+
@@ -29,8 +25,10 @@
 +------------------------+
 ```
 
-### value->object
-これは利用していないな。
+#### 初期値
+
+`(make-hash-table :test 'equalp)`
+
 
 ## Operators
 
