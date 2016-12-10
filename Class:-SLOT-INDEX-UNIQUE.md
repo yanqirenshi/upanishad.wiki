@@ -41,7 +41,7 @@
 ### add-object
 
 |       | name  | type                         | description |
-|-------+-------+------------------------------+-------------|
+|-------|-------|------------------------------|-------------|
 | args  | index | [[Class: SLOT-INDEX-UNIQUE]] |             |
 |       | meme  | [[Class: MEME]]              |             |
 | value | index | [[Class: SLOT-INDEX-UNIQUE]] |             |
@@ -49,7 +49,7 @@
 ### remove-object
 
 |       | name  | type                         | description |
-|-------+-------+------------------------------+-------------|
+|-------|-------|------------------------------|-------------|
 | args  | index | [[Class: SLOT-INDEX-UNIQUE]] |             |
 |       | meme  | [[Class: MEME]]              |             |
 | value | index | [[Class: SLOT-INDEX-UNIQUE]] |             |
@@ -57,7 +57,7 @@
 ### change-object
 
 |       | name  | type                         | description |
-|-------+-------+------------------------------+-------------|
+|-------|-------|------------------------------|-------------|
 | args  | index | [[Class: SLOT-INDEX-UNIQUE]] |             |
 |       | meme  | [[Class: MEME]]              |             |
 | value | index | [[Class: SLOT-INDEX-UNIQUE]] |             |
