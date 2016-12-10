@@ -1,4 +1,4 @@
-package: upanishad.index
+[[Package: UPANISHAD.INDEX]]
 
 # Class Precedence List
 
