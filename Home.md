@@ -1,11 +1,17 @@
-1. [[Structure]]
-1. [[Classes]]
-1. [[Packages]]
-1. [[Tutorial]]
-1. [[About]]
-1. [[Template]]
+## 利用
 1. [[Tutorial]]
 
-1. [[Replication]]
-1. [[Sharding]]
-1. [[Backup]]
+## 機能
+- [[Index]]
+- [[Replication]]
+- [[Sharding]]
+- [[Transaction]]
+- [[Backup]]
+
+## [[構成|Structure]]
+1. [[Classes]]
+1. [[Packages]]
+
+## 他
+1. [[About]]
+1. [[Template]]
